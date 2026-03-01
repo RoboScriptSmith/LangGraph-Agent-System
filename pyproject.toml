@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "langgraph-agent-system"
+version = "1.0.0"
+description = "Multi-agent supervisor-planner-researcher-critic orchestration platform built on LangGraph StateGraph."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "langgraph>=1.1.0",
+    "langchain-core>=1.0.0",
+    "fastapi>=0.109.0",
+    "uvicorn>=0.27.0",
+    "pydantic>=2.6.0",
+    "httpx>=0.27.0",
+]

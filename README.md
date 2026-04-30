@@ -10,3 +10,6 @@ python cli.py run --query "Explain LangGraph checkpoint architecture"
 uvicorn api:app --reload
 python -m unittest discover -s tests -v
 ```
+
+---
+Release Version: `1.0.0`
